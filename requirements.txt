@@ -1,0 +1,9 @@
+fastapi
+requests
+dune-client
+joblib
+uvicorn
+redis
+
+# added newly 
+python-dotenv 
